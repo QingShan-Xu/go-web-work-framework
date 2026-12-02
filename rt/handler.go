@@ -44,7 +44,6 @@ func (h *handler) serveHTTP(w http.ResponseWriter, r *http.Request) *bm.Res {
 		}
 	}
 
-	fmt.Printf("%+v", bindData)
 	currentDB := db.DB.GORM.Session(&gorm.Session{})
 
 	// 应用查询范围（Scopes）。
